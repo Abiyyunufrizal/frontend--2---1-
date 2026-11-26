@@ -1,0 +1,206 @@
+import {
+  LayoutDashboard,
+  Folder,
+  KeyRound,
+  Database,
+  Globe,
+  Settings,
+  FileText,
+  Users,
+  Package,
+  ShoppingCart,
+  CreditCard,
+  Terminal,
+  Plus,
+  Hexagon,
+  Zap,
+  ShieldCheck,
+  ExternalLink,
+  Server,
+  Ticket,
+  Archive,
+  Network,
+  Mail,
+  BarChart3,
+  ShieldAlert,
+  MonitorCog,
+  UserCog,
+} from "lucide-react";
+import type { MenuItem } from "@/components/layout/app-shell";
+
+const ic = "h-4 w-4";
+
+export const clientMenu: MenuItem[] = [
+  { href: "/client", label: "Dashboard", icon: <LayoutDashboard className={ic} /> },
+  {
+    group: "LAYANAN",
+    href: "/client/hosting",
+    label: "Shared Hosting",
+    icon: <Globe className={ic} />,
+  },
+  {
+    group: "LAYANAN",
+    href: "/client/vps",
+    label: "VPS RDP Windows",
+    icon: <Server className={ic} />,
+  },
+  { href: "/checkout", label: "+ Pesan Layanan Baru", icon: <Plus className={ic} /> },
+  {
+    group: "TRANSAKSI",
+    href: "/client/orders",
+    label: "Pesanan Saya",
+    icon: <ShoppingCart className={ic} />,
+  },
+  {
+    group: "TRANSAKSI",
+    href: "/client/invoices",
+    label: "Tagihan",
+    icon: <CreditCard className={ic} />,
+  },
+];
+
+export const panelMenu: MenuItem[] = [
+  { group: "UTAMA", href: "/panel", label: "Dashboard", icon: <LayoutDashboard className={ic} /> },
+  {
+    group: "FILE & TRANSFER",
+    href: "/panel/files",
+    label: "File Manager",
+    icon: <Folder className={ic} />,
+  },
+  {
+    group: "FILE & TRANSFER",
+    href: "/panel/ftp",
+    label: "Akses FTP",
+    icon: <KeyRound className={ic} />,
+  },
+  {
+    group: "FILE & TRANSFER",
+    href: "/panel/backup",
+    label: "Backup & Restore",
+    icon: <Archive className={ic} />,
+  },
+  {
+    group: "DATABASE",
+    href: "/panel/databases",
+    label: "Database MySQL",
+    icon: <Database className={ic} />,
+  },
+  {
+    group: "DATABASE",
+    href: "/panel/phpmyadmin",
+    label: "phpMyAdmin",
+    icon: <ExternalLink className={ic} />,
+  },
+  {
+    group: "EMAIL",
+    href: "/panel/email",
+    label: "Akun Email",
+    icon: <Mail className={ic} />,
+  },
+  {
+    group: "DOMAIN & RUNTIME",
+    href: "/panel/domains",
+    label: "Domain & SSL",
+    icon: <ShieldCheck className={ic} />,
+  },
+  {
+    group: "DOMAIN & RUNTIME",
+    href: "/panel/subdomains",
+    label: "Subdomain",
+    icon: <Network className={ic} />,
+  },
+  {
+    group: "DOMAIN & RUNTIME",
+    href: "/panel/php",
+    label: "Konfigurasi PHP",
+    icon: <Settings className={ic} />,
+  },
+  {
+    group: "DOMAIN & RUNTIME",
+    href: "/panel/nodejs",
+    label: "Node.js",
+    icon: <Hexagon className={ic} />,
+  },
+  {
+    group: "DOMAIN & RUNTIME",
+    href: "/panel/golang",
+    label: "Golang",
+    icon: <Zap className={ic} />,
+  },
+  {
+    group: "DOMAIN & RUNTIME",
+    href: "/panel/logs",
+    label: "Access & Error Logs",
+    icon: <FileText className={ic} />,
+  },
+  {
+    group: "DOMAIN & RUNTIME",
+    href: "/panel/metrics",
+    label: "Metrik & Trafik",
+    icon: <BarChart3 className={ic} />,
+  },
+  {
+    group: "KEAMANAN",
+    href: "/panel/security",
+    label: "Security & SSL",
+    icon: <ShieldAlert className={ic} />,
+  },
+  {
+    group: "KEAMANAN",
+    href: "/panel/server-info",
+    label: "Info Server",
+    icon: <MonitorCog className={ic} />,
+  },
+  {
+    group: "AKUN",
+    href: "/panel/account",
+    label: "Pengaturan Akun",
+    icon: <UserCog className={ic} />,
+  },
+];
+
+export const adminMenu: MenuItem[] = [
+  { group: "ADMIN", href: "/admin", label: "Dashboard", icon: <LayoutDashboard className={ic} /> },
+  {
+    group: "ADMIN",
+    href: "/admin/users",
+    label: "Daftar Pelanggan",
+    icon: <Users className={ic} />,
+  },
+  {
+    group: "ADMIN",
+    href: "/admin/hosting",
+    label: "Akun Shared Hosting",
+    icon: <Globe className={ic} />,
+  },
+  {
+    group: "ADMIN",
+    href: "/admin/orders",
+    label: "Pesanan VPS RDP",
+    icon: <ShoppingCart className={ic} />,
+  },
+  {
+    group: "ADMIN",
+    href: "/admin/products",
+    label: "Paket Shared Hosting",
+    icon: <Package className={ic} />,
+  },
+  {
+    group: "ADMIN",
+    href: "/admin/vps",
+    label: "Paket VPS RDP",
+    icon: <Server className={ic} />,
+  },
+  {
+    group: "ADMIN",
+    href: "/admin/vouchers",
+    label: "Voucher Diskon",
+    icon: <Ticket className={ic} />,
+  },
+  {
+    group: "ADMIN",
+    href: "/admin/logs",
+    label: "Log Provisioning",
+    icon: <Terminal className={ic} />,
+  },
+];
